@@ -8,13 +8,13 @@ Rows come from Lynch's books, columns, interviews and reporting. The last sectio
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. The status column says whether a row is his own account, a colleague's, or reporting.
 
-**46 episodes** across 3 sections.
+**48 episodes** across 3 sections.
 
 ## Sections
 
 - [Life and career (22)](#life-and-career)
 - [Anecdotes from his columns and interviews (indexed in this repo) (6)](#anecdotes-from-his-columns-and-interviews-indexed-in-this-repo)
-- [Small moments: neighbors, family, coworkers, chance meetings (18)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (20)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Life and career
 
@@ -75,4 +75,6 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. The status column
 | 1990 | Standing in the rain at a soccer game | Lynch's firsthand account | He remembered standing in the rain at his daughter's soccer game, cheering, and thinking he wanted to see more of them. | [Kingswell](https://www.kingswell.io/p/peter-lynch-the-wisdom-of-walking) |
 | 1990 | The St. Agnes seventh graders | Lynch's firsthand account · Beating the Street | A seventh-grade class at St. Agnes School in Arlington picked 14 stocks that gained 70% in two years against the S&P's 26%; they invited Lynch to visit their 'portfolio department,' the classroom. | [Simon & Schuster excerpt](https://www.simonandschuster.com/books/Beating-the-Street/Peter-Lynch/9780671891633) |
 | 1990s | A seventh-grade class beats the pros | Book account as retold | Lynch loved a seventh-grade class whose paper portfolio of toy makers, baseball-card companies, clothing chains and Coke showed the buy-what-you-know idea at work. | [rbcpa summary](https://www.rbcpa.com/commentary-archive/lynchs-25-golden-rules/) · [Daily Reckoning](https://dailyreckoning.com/trading-like-a-seventh-grader/) |
+| 2000s | A Bogleheads poster's dinner invite | Forum post | A Bogleheads member posted that he was about to have dinner with Lynch and asked the forum what to ask him. | [Bogleheads forum](https://www.bogleheads.org/forum/viewtopic.php?t=2577) |
 | 2022 | Caddie Hall of Fame | Press release | Lynch was inducted into the Caddie Hall of Fame for using caddying as a steppingstone. | [WGA](https://wgaesf.org/the-latest-news/2628-investment-icon-peter-lynch-inducted-into-caddie-hall-of-fame) |
+| 2025 | Still vice chairman at 81 | Interview · The Compound | In a rare 2025 sit-down with Josh Brown, the 81-year-old Lynch, still Fidelity vice chairman, retold how a caddie job led to Fidelity. | [The Compound and Friends transcript](https://podscripts.co/podcasts/the-compound-and-friends/how-peter-lynch-became-the-greatest-fund-manager-of-all-time) · [Hedge Fund Alpha](https://hedgefundalpha.com/news/peter-lynch-interview/) |
