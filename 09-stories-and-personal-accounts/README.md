@@ -8,13 +8,13 @@ Rows come from Lynch's books, columns, interviews and reporting. The last sectio
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. The status column says whether a row is his own account, a colleague's, or reporting.
 
-**33 episodes** across 3 sections.
+**40 episodes** across 3 sections.
 
 ## Sections
 
 - [Life and career (22)](#life-and-career)
 - [Anecdotes from his columns and interviews (indexed in this repo) (6)](#anecdotes-from-his-columns-and-interviews-indexed-in-this-repo)
-- [Small moments: neighbors, family, coworkers, chance meetings (5)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (12)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Life and career
 
@@ -58,8 +58,15 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. The status column
 
 | Date | Episode | Verification status | Summary | Source |
 | --- | --- | --- | --- | --- |
+| 1968 | Marrying Carolyn, a bridge Grand Life Master | Reference entry | Lynch married Carolyn Hoff in May 1968; she later became a Grand Life Master at bridge and co-founded the Lynch Foundation. | [Wikipedia (Carolyn Lynch)](https://en.wikipedia.org/wiki/Carolyn_Lynch) |
 | 1971 | Carolyn comes home with L'eggs | Lynch's firsthand account · Frontline | His wife Carolyn brought home L'eggs pantyhose from the supermarket and said they were great; Lynch joked she almost had a black belt in shopping. Hanes became one of Magellan's best stocks. | [PBS Frontline](https://www.pbs.org/wgbh/pages/frontline/shows/betting/pros/lynch.html) · [MOI Global (1994 lecture)](https://moiglobal.com/peter-lynch-1994/) |
 | 1980s | Saturdays at the Gap with his daughters | Book account as retold | His daughters asked every Saturday to be taken to the Gap; he gave them $100, sat in the mall waiting, and after a few weekends noticed how busy the store was. | [PersonalFinanceLab](https://www.personalfinancelab.com/investing101/chapter4/4-05-meet-peter-lynch/) |
 | 1980s | Dragged into The Body Shop at Christmas | Book account as retold | On a Christmas shopping trip his daughters pulled him into The Body Shop; he noticed how crowded it was and looked into the company. | [Daily Reckoning](https://dailyreckoning.com/trading-like-a-seventh-grader/) |
+| 1980s | Three nights in three La Quintas | Lynch's firsthand account · One Up on Wall Street | Tipped off by someone at rival Holiday Inn, Lynch stayed three nights in three different La Quintas, decided it equaled Holiday Inn, and bought as much as Magellan could. | [Book transcript notes](https://coconote.app/notes/e01d3cde-1a2b-4666-ad8d-a789012716cd/transcript) · [Capex Cat](https://capexcat.substack.com/p/peter-lynch-buy-what-you-know) |
+| 1980s | Coffee and long lines at his local Dunkin' | Lynch's firsthand account | A regular for the coffee, Lynch noticed lines and repeat customers at Dunkin' Donuts, and that people still came in during recessions. | [ii.co.uk](https://www.ii.co.uk/analysis-commentary/how-invest-best-peter-lynch-ii534756) · [Equitymaster](https://www.equitymaster.com/detail.asp?date=11%2F02%2F2026&story=1&title=3-Ways-to-Beat-the-Market-How-Peter-Lynch-Made-15-Times-His-Money-From-a-Donut-Company) |
+| 1980s | Saturdays and Sunday mornings before Mass | Reporting | He visited up to three companies a day, worked Saturdays and early Sunday mornings before Mass, and spent a week a month on the road. | [Capex Cat](https://capexcat.substack.com/p/peter-lynch-buy-what-you-know) |
+| 1980s | Holding stocks out of courtesy | Colleague's account | Joel Tillinghast said Lynch held hundreds of tiny positions because he felt it was bad form to keep calling a company without owning its stock. | [Wikipedia](https://en.wikipedia.org/wiki/Peter_Lynch) |
 | 1987-10 | Calling in from an Irish hotel | Lynch's firsthand account | After the Dow fell 112 points on the Friday, Lynch called in from his hotel in Ireland and told Carolyn they'd have to go back if Monday was bad too. | [MOI Global (1994 lecture)](https://moiglobal.com/peter-lynch-1994/) |
+| 1987-10 | Picking sales from a hotel room in Dingle | Reporting | During the crash Lynch spent an afternoon in a hotel room in Dingle, Ireland, on the phone deciding which of the fund's 1,500 stocks to sell. | [Capex Cat](https://capexcat.substack.com/p/peter-lynch-buy-what-you-know) |
+| 1990 | Standing in the rain at a soccer game | Lynch's firsthand account | He remembered standing in the rain at his daughter's soccer game, cheering, and thinking he wanted to see more of them. | [Kingswell](https://www.kingswell.io/p/peter-lynch-the-wisdom-of-walking) |
 | 1990s | A seventh-grade class beats the pros | Book account as retold | Lynch loved a seventh-grade class whose paper portfolio of toy makers, baseball-card companies, clothing chains and Coke showed the buy-what-you-know idea at work. | [rbcpa summary](https://www.rbcpa.com/commentary-archive/lynchs-25-golden-rules/) · [Daily Reckoning](https://dailyreckoning.com/trading-like-a-seventh-grader/) |
