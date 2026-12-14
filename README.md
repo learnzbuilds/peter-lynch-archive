@@ -1,5 +1,7 @@
 # Peter Lynch Archive (Fidelity Magellan, 1977-1990)
 
+- [Stories and personal accounts](09-stories-and-personal-accounts/README.md): 28 sourced episodes with verification status.
+
 A structured Markdown index of Peter Lynch's public communications and the best publicly verifiable sources about him: interviews, talks, his *Worth* magazine columns, Magellan Fund commentary, anecdotes, books and profiles. Modeled on [warren-buffett-archive](https://github.com/dmarlin-umich/warren-buffett-archive).
 
 **This is mostly an index, not a text dump.** Nearly everything Lynch has published is copyrighted or sits behind a paywall, so for those items the repo stores title, date, source URL, a short summary and at most one short quote (one or two sentences), never the text itself. Only one document is full text: the openly licensed Wikipedia article.
