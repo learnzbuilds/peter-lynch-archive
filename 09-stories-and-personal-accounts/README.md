@@ -8,12 +8,13 @@ Rows come from Lynch's books, columns, interviews and reporting. The last sectio
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. The status column says whether a row is his own account, a colleague's, or reporting.
 
-**28 episodes** across 2 sections.
+**33 episodes** across 3 sections.
 
 ## Sections
 
 - [Life and career (22)](#life-and-career)
 - [Anecdotes from his columns and interviews (indexed in this repo) (6)](#anecdotes-from-his-columns-and-interviews-indexed-in-this-repo)
+- [Small moments: neighbors, family, coworkers, chance meetings (5)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Life and career
 
@@ -52,3 +53,13 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. The status column
 | 1997-01-14 | Hanes and L'eggs: the supermarket lesson from his wife | Lynch's firsthand account · index entry | Lynch recounts how Hanes test-marketed L'eggs in Boston and other markets, how his wife Carolyn brought the product home and liked it, and how he then researched where women bought hosiery. The same story is retold in the Wharton Magazine profile. | [archive entry](../05-personal-anecdotes/1997-01-14-hanes-and-l-eggs-the-supermarket-lesson-from-his-wife.md) |
 | 1997-01-14 | Taco Bell and turning over rocks | Lynch's firsthand account · index entry | Lynch explains his flexibility across unions, steel and textiles, buying small restaurant company Taco Bell early, and the idea that looking at ten companies turns up one worth owning. | [archive entry](../05-personal-anecdotes/1997-01-14-taco-bell-and-turning-over-rocks.md) |
 | 1998-10 | Sears: a lifelong customer and investor | Lynch's firsthand account · index entry | Lynch describes his long history with Sears as customer and shareholder and his talks with its executives Edward Brennan and Arthur Martinez. | [archive entry](../05-personal-anecdotes/1998-10-sears-a-lifelong-customer-and-investor.md) |
+
+## Small moments: neighbors, family, coworkers, chance meetings
+
+| Date | Episode | Verification status | Summary | Source |
+| --- | --- | --- | --- | --- |
+| 1971 | Carolyn comes home with L'eggs | Lynch's firsthand account · Frontline | His wife Carolyn brought home L'eggs pantyhose from the supermarket and said they were great; Lynch joked she almost had a black belt in shopping. Hanes became one of Magellan's best stocks. | [PBS Frontline](https://www.pbs.org/wgbh/pages/frontline/shows/betting/pros/lynch.html) · [MOI Global (1994 lecture)](https://moiglobal.com/peter-lynch-1994/) |
+| 1980s | Saturdays at the Gap with his daughters | Book account as retold | His daughters asked every Saturday to be taken to the Gap; he gave them $100, sat in the mall waiting, and after a few weekends noticed how busy the store was. | [PersonalFinanceLab](https://www.personalfinancelab.com/investing101/chapter4/4-05-meet-peter-lynch/) |
+| 1980s | Dragged into The Body Shop at Christmas | Book account as retold | On a Christmas shopping trip his daughters pulled him into The Body Shop; he noticed how crowded it was and looked into the company. | [Daily Reckoning](https://dailyreckoning.com/trading-like-a-seventh-grader/) |
+| 1987-10 | Calling in from an Irish hotel | Lynch's firsthand account | After the Dow fell 112 points on the Friday, Lynch called in from his hotel in Ireland and told Carolyn they'd have to go back if Monday was bad too. | [MOI Global (1994 lecture)](https://moiglobal.com/peter-lynch-1994/) |
+| 1990s | A seventh-grade class beats the pros | Book account as retold | Lynch loved a seventh-grade class whose paper portfolio of toy makers, baseball-card companies, clothing chains and Coke showed the buy-what-you-know idea at work. | [rbcpa summary](https://www.rbcpa.com/commentary-archive/lynchs-25-golden-rules/) · [Daily Reckoning](https://dailyreckoning.com/trading-like-a-seventh-grader/) |
