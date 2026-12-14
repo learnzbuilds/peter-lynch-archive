@@ -8,13 +8,13 @@ Rows come from Lynch's books, columns, interviews and reporting. The last sectio
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. The status column says whether a row is his own account, a colleague's, or reporting.
 
-**40 episodes** across 3 sections.
+**46 episodes** across 3 sections.
 
 ## Sections
 
 - [Life and career (22)](#life-and-career)
 - [Anecdotes from his columns and interviews (indexed in this repo) (6)](#anecdotes-from-his-columns-and-interviews-indexed-in-this-repo)
-- [Small moments: neighbors, family, coworkers, chance meetings (12)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (18)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Life and career
 
@@ -58,6 +58,10 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. The status column
 
 | Date | Episode | Verification status | Summary | Source |
 | --- | --- | --- | --- | --- |
+| 1950s | Five golf tips for five stock tips | Lynch's firsthand account · One Up on Wall Street | In a single round he might hand out five golf tips and get five stock tips back; helping George Sullivan find his ball helped him find a career. | [One Up on Wall Street (flipbook)](https://fliphtml5.com/xpuiu/krgg/One_Up_On_Wall_Street_by_Peter_Lynch/) |
+| 1950s | Big tipper beats good golfer | Lynch's firsthand account | He learned to choose a bad round with a big tipper over a great round with a bad tipper. | [One Up on Wall Street (flipbook)](https://fliphtml5.com/xpuiu/krgg/One_Up_On_Wall_Street_by_Peter_Lynch/) |
+| 1955 | $2 a bag at Brae Burn | Foundation profile | He started caddying at 11 for $2 a bag; at 17 he ran the club's refreshment stand, which is how he got to know members including Fidelity's George Sullivan. | [Philanthropy Roundtable](https://www.philanthropyroundtable.org/peter-lynch-receives-2026-devos-family-prize-recognizing-philanthropy-focused-on-faith-family-and-opportunity/) |
+| 1961 | $300 scholarship, $1,000 tuition | Reporting | A $300-a-year Ouimet caddie scholarship plus caddie money and a small ROTC stipend covered his $1,000 Boston College tuition. | [PowerFades](https://www.powerfades.com/features/6bdf99d1-18dc-4a6e-87cd-3ca5b11caecd) · [Philanthropy Roundtable](https://www.philanthropyroundtable.org/peter-lynch-receives-2026-devos-family-prize-recognizing-philanthropy-focused-on-faith-family-and-opportunity/) |
 | 1968 | Marrying Carolyn, a bridge Grand Life Master | Reference entry | Lynch married Carolyn Hoff in May 1968; she later became a Grand Life Master at bridge and co-founded the Lynch Foundation. | [Wikipedia (Carolyn Lynch)](https://en.wikipedia.org/wiki/Carolyn_Lynch) |
 | 1971 | Carolyn comes home with L'eggs | Lynch's firsthand account · Frontline | His wife Carolyn brought home L'eggs pantyhose from the supermarket and said they were great; Lynch joked she almost had a black belt in shopping. Hanes became one of Magellan's best stocks. | [PBS Frontline](https://www.pbs.org/wgbh/pages/frontline/shows/betting/pros/lynch.html) · [MOI Global (1994 lecture)](https://moiglobal.com/peter-lynch-1994/) |
 | 1980s | Saturdays at the Gap with his daughters | Book account as retold | His daughters asked every Saturday to be taken to the Gap; he gave them $100, sat in the mall waiting, and after a few weekends noticed how busy the store was. | [PersonalFinanceLab](https://www.personalfinancelab.com/investing101/chapter4/4-05-meet-peter-lynch/) |
@@ -69,4 +73,6 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. The status column
 | 1987-10 | Calling in from an Irish hotel | Lynch's firsthand account | After the Dow fell 112 points on the Friday, Lynch called in from his hotel in Ireland and told Carolyn they'd have to go back if Monday was bad too. | [MOI Global (1994 lecture)](https://moiglobal.com/peter-lynch-1994/) |
 | 1987-10 | Picking sales from a hotel room in Dingle | Reporting | During the crash Lynch spent an afternoon in a hotel room in Dingle, Ireland, on the phone deciding which of the fund's 1,500 stocks to sell. | [Capex Cat](https://capexcat.substack.com/p/peter-lynch-buy-what-you-know) |
 | 1990 | Standing in the rain at a soccer game | Lynch's firsthand account | He remembered standing in the rain at his daughter's soccer game, cheering, and thinking he wanted to see more of them. | [Kingswell](https://www.kingswell.io/p/peter-lynch-the-wisdom-of-walking) |
+| 1990 | The St. Agnes seventh graders | Lynch's firsthand account · Beating the Street | A seventh-grade class at St. Agnes School in Arlington picked 14 stocks that gained 70% in two years against the S&P's 26%; they invited Lynch to visit their 'portfolio department,' the classroom. | [Simon & Schuster excerpt](https://www.simonandschuster.com/books/Beating-the-Street/Peter-Lynch/9780671891633) |
 | 1990s | A seventh-grade class beats the pros | Book account as retold | Lynch loved a seventh-grade class whose paper portfolio of toy makers, baseball-card companies, clothing chains and Coke showed the buy-what-you-know idea at work. | [rbcpa summary](https://www.rbcpa.com/commentary-archive/lynchs-25-golden-rules/) · [Daily Reckoning](https://dailyreckoning.com/trading-like-a-seventh-grader/) |
+| 2022 | Caddie Hall of Fame | Press release | Lynch was inducted into the Caddie Hall of Fame for using caddying as a steppingstone. | [WGA](https://wgaesf.org/the-latest-news/2628-investment-icon-peter-lynch-inducted-into-caddie-hall-of-fame) |
